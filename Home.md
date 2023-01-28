@@ -14,10 +14,11 @@ erablue_resort本体のダウンロードは、[こちら](https://github.com/er
 ```
 <br><br>
 <details>
-<summary>過去投稿メッセージ</summary>
+<summary>過去投稿メッセージ</summary><div>
+
 ```
 1/28 18:46
 githubの導入を行いました。またバグ潰しをしました。
 >>444、>>446、>>452のバグについては修正済みのはずです。
 ```
-</details>
+</div></details>
