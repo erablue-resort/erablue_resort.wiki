@@ -1,6 +1,13 @@
 アップロード時のコメントを追加していきます。<br>
 erablue_resort本体のダウンロードは、[こちら](https://github.com/erablue-resort/erablue_resort/archive/refs/heads/main.zip)より入手してください。
+したらばに正引き逆引き制限で書き込めないため、基本的にDiscordで作業中です。
+Discord鯖は[こちら](https://discord.gg/zCWzA8kbgp)
 <br><br>
+2/1　23:07
+```
+Discordにて報告されたバグを修正しました。
+新規マップ追加の作業中です。
+```
 2/1　9:28
 ```
 >>473>>474
