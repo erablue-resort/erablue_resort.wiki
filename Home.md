@@ -1,5 +1,5 @@
 アップロード時のコメントを追加していきます。<br>
-erablue_resort本体のダウンロードは、[こちら](https://github.com/erablue-resort/erablue_resort/archive/refs/heads/main.zip)より入手してください。
+erablue_resort本体のダウンロードは、[こちら](https://github.com/erablue-resort/erablue_resort/archive/refs/heads/main.zip)より入手してください。<br>
 したらばに正引き逆引き制限で書き込めないため、基本的にDiscordで作業中です。
 Discord鯖は[こちら](https://discord.gg/zCWzA8kbgp)
 <br><br>
