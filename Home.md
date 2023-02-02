@@ -2,7 +2,7 @@
 erablue_resort本体のダウンロードは、[こちら](https://github.com/erablue-resort/erablue_resort/archive/refs/heads/main.zip)より入手してください。<br>
 したらばに正引き逆引き制限で書き込めないため、基本的にDiscordで作業中です。
 Discord鯖は[こちら](https://discord.gg/zCWzA8kbgp)<br>
-現在のタスク一覧<br>・空挺港の店舗導入処理<br>・好感度システム改修<br>・画像サイズ切り替えオプション
+現在のタスク一覧<br>・空挺港の店舗導入処理（いまここ）<br>・好感度システム改修<br>・画像サイズ切り替えオプション
 <br><br>
 2/2 21:08
 ```
