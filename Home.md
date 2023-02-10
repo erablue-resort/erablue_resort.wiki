@@ -2,7 +2,7 @@
 erablue_resort本体のダウンロードは、[こちら](https://github.com/erablue-resort/erablue_resort/archive/refs/heads/main.zip)より入手してください。<br>
 したらばに正引き逆引き制限で書き込めないため、基本的にDiscordで作業中です。
 Discord鯖は[こちら](https://discord.gg/zCWzA8kbgp)<br>
-現在のタスク一覧<br>・好感度システム改修（いまここ）<br>・あなたの体格その他の設定
+現在のタスク一覧<br>・あなたの体格その他の設定（いまここ）<br>
 <br><br>
 ```
 2/10 19:40
