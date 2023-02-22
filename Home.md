@@ -2,7 +2,7 @@
 erablue_resort本体のダウンロードは、[こちら](https://github.com/erablue-resort/erablue_resort/archive/refs/heads/main.zip)より入手してください。<br>
 したらばに正引き逆引き制限で書き込めないため、基本的にDiscordで作業中です。
 Discord鯖は[こちら](https://discord.gg/zCWzA8kbgp)<br>
-現在のタスク一覧<br>・指輪装備の実装（いまここ）<br>・イヤリング装備の実装
+現在のタスク一覧<br>・イヤリング装備の実装（いまここ）
 <br><br>
 ```
 02/22 19:55
