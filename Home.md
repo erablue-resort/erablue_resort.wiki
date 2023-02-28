@@ -2,12 +2,16 @@
 erablue_resort本体のダウンロードは、[こちら](https://github.com/erablue-resort/erablue_resort/archive/refs/heads/main.zip)より入手してください。<br>
 したらばに正引き逆引き制限で書き込めないため、基本的にDiscordで作業中です。
 Discord鯖は[こちら](https://discord.gg/zCWzA8kbgp)<br>
-現在のタスク一覧<br>・イヤリング装備の実装（いまここ）<br>・刻印処理の改定<br>・イベントの追加、ダンジョンの追加
+現在のタスク一覧<br>・刻印処理の改定（いまここ）<br>・イベントの追加、ダンジョンの追加
 <br><br>
 ```
 02/28 21:21
 イヤリング処理をちょっとお休みしつつ、表示形式を調節中。
 もっといい感じのUIにしたい……
+
+23:45
+イヤリング処理多分終わりました。
+火以外の耳飾りをちまちま追加すれば一端終わりです
 ```
 <br><br>
 <details>
