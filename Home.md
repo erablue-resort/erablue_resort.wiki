@@ -4,9 +4,9 @@ erablue_resort本体のダウンロードは、[こちら](https://github.com/er
 Discord鯖は[こちら](https://discord.gg/zCWzA8kbgp)<br>
 現在のタスク一覧<br>・刻印処理の改定（いまここ）<br>・イベントの追加、ダンジョンの追加
 <br><br>
-```
 ![image](https://user-images.githubusercontent.com/123752794/224363452-c856e651-d5ec-43a8-83e9-81ea334242d7.png)
 
+```
 3/11 1:02
 ◯◯システム、改め干渉システムを構築中です。
 eraの力による干渉を強化する、という感じのフレーバーにしました。
