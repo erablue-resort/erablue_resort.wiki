@@ -8,8 +8,8 @@ Discord鯖は[こちら](https://discord.gg/zCWzA8kbgp)<br>
 5/24 19:56
 古戦場の傍らぽちぽちダンジョン改定を進めています。
 画面は開発中のものですがこんな感じになる予定です
-![image](https://github.com/erablue-resort/erablue_resort/assets/123752794/daeca169-db99-484a-98c4-928babc288ce)
 ```
+![image](https://github.com/erablue-resort/erablue_resort/assets/123752794/daeca169-db99-484a-98c4-928babc288ce)
 ```
 >>515
 需要が高いみたいなので完全選択制での雇用方法を追加で作ります。
