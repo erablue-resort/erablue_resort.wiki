@@ -2,7 +2,7 @@
 erablue_resort本体のダウンロードは、[こちら](https://github.com/erablue-resort/erablue_resort/archive/refs/heads/main.zip)より入手してください。<br>
 したらばに正引き逆引き制限で書き込めないため、基本的にDiscordで作業中です。
 Discord鯖は[こちら](https://discord.gg/zCWzA8kbgp)<br>
-現在のタスク一覧<br>・オートコマンドの追加（案が出次第随時）<br>・イベントの追加、ダンジョンの追加（凍結中）
+現在のタスク一覧<br>・ダンジョン改定作業<br>・オートコマンドの追加（案が出次第随時）<br>・イベントの追加、ダンジョンの追加（凍結中）
 <br><br>
 ```
 5/31 22:00
