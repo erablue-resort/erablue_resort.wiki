@@ -10,8 +10,6 @@ rsp暇人様から、挿入断面図アニメーションを移植していた�
 eraTWバリアント様からの移植です。（許可関連については_ANIMEフォルダのtxtを参照してください）
 えっちになったぜ！！
 ```
-![image](https://github.com/erablue-resort/erablue_resort/assets/123752794/8996abd4-2b6a-4912-ac77-b21e8ec9bc21)
-
 <br><br>
 <details>
 <summary>過去投稿メッセージ</summary><div>
