@@ -15,7 +15,8 @@ Discord鯖は[こちら](https://discord.gg/zCWzA8kbgp)<br>
 戦闘時口上追加するの忘れてたので追加しました。
 ついでに口上テンプレートにも追加しています。
 ```
-![image](https://github.com/erablue-resort/erablue_resort/assets/123752794/389357c4-0660-48c2-a8ba-4806f240a296)
+![image](https://github.com/erablue-resort/erablue_resort/assets/123752794/f522b413-0edd-492b-a246-de9a049fe570)
+
 <br><br>
 <details>
 <summary>過去投稿メッセージ</summary><div>
