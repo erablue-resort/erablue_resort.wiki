@@ -4,6 +4,9 @@ erablue_resort本体のダウンロードは、[こちら](https://github.com/er
 Discord鯖は[こちら](https://discord.gg/zCWzA8kbgp)<br>
 現在のタスク一覧<br>・人食い鳥の島のボス仕上げ<br>・リゾート経営システム<br>・ZPの使用先拡充
 <br><br>
+※※※※※emuera本体更新の影響で.NET 7が必要になっています！※※※※※
+※※※※※各自導入をお願いします！※※※※※
+<br><br>
 ```
 7/10 23:08
 ・アイテム購入画面のレイアウトを変更
