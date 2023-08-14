@@ -5,8 +5,8 @@ Discord鯖は[こちら](https://discord.gg/zCWzA8kbgp)<br>
 現在のタスク一覧<br>・ZPの使用先拡充（触手モード実装）
 <br><br>
 ※※※※※emuera本体更新の影響で.NET 7が必要になっています！※※※※※<br>
-※※※※※各自導入をお願いします！※※※※※
-導入URL：https://dotnet.microsoft.com/ja-jp/download
+※※※※※各自導入をお願いします！※※※※※<br>
+導入URL：https://dotnet.microsoft.com/ja-jp/download<br>
 マイクロソフト公式なのでURL踏みたくない人は検索からどうぞ
 <br><br>
 ```
