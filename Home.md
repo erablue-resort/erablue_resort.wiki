@@ -10,11 +10,14 @@ Discord鯖は[こちら](https://discord.gg/zCWzA8kbgp)<br>
 マイクロソフト公式ページからDL出来ます。URL踏みたくない人は検索からどうぞ
 <br><br>
 ```
-8/27 1:07
-タイトル画面を作成しました。
-なかなか良い出来だと自画自賛しています。
+8/27 16:46
+・CSVエディタ機能を実装
+	簡単にオリジナルのキャラを作ることができるCSVエディタをタイトル画面に実装
+	作成したファイルをCSV/キャラデータ内に入れれば自動でゲーム内に登場
+
+CSVの書き方が分からなくてもキャラクターを追加できる機能を実装しました。
+同行キャラの設定以外は全てこのエディタで作成可能なはずです。
 ```
-![image](https://github.com/erablue-resort/erablue_resort/assets/123752794/f6f434c6-91b1-41d1-b4fd-9c6a08b7562d)
 
 ```
 ・セーブデータ互換切断のお知らせ
@@ -27,6 +30,12 @@ Discord鯖は[こちら](https://discord.gg/zCWzA8kbgp)<br>
 <details>
 <summary>過去投稿メッセージ</summary><div>
 
+```
+8/27 1:07
+タイトル画面を作成しました。
+なかなか良い出来だと自画自賛しています。
+```
+![image](https://github.com/erablue-resort/erablue_resort/assets/123752794/f6f434c6-91b1-41d1-b4fd-9c6a08b7562d)
 ```
 8/25 18:09
 ・コマンド実行時にリセットしていたTCVARの0~99・一部のTFLAGをRCVARに移設
