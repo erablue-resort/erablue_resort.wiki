@@ -2,6 +2,7 @@
 erablue_resort本体のダウンロードは、[こちら](https://github.com/erablue-resort/erablue_resort/archive/refs/heads/main.zip)より入手してください。<br>
 したらばに正引き逆引き制限で書き込めないため、基本的にDiscordで作業中です。
 Discord鯖は[こちら](https://discord.gg/zCWzA8kbgp)<br>
+有志に生成していただいた顔グラ画像まとめリンクを作りました。[こちら](https://www.dropbox.com/scl/fo/v1td0v9ud4eucalnnnkal/h?rlkey=9fph7swess03tl9qjf6gfpiic&dl=0)よりDL出来ます。<br>
 現在のタスク一覧<br>・
 <br><br>
 ※※※※※emuera本体更新の影響で.NET 7が必要になっています！※※※※※<br>
