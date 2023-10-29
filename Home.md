@@ -18,9 +18,9 @@ Discord鯖は[こちら](https://discord.gg/zCWzA8kbgp)<br>
 
 バリアントとは別に、ダンジョンの作成を簡単にするためのツールを自分用に作成していました。
 こんなんです（下参照）
-![image](https://github.com/erablue-resort/erablue_resort/assets/123752794/911e7674-348b-41a3-83cb-c2d196600727)
 これを使って早速ダンジョンをざくざく作って行こうと思います
 ```
+![image](https://github.com/erablue-resort/erablue_resort/assets/123752794/911e7674-348b-41a3-83cb-c2d196600727)
 
 <br><br>
 <details>
