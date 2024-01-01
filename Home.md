@@ -32,7 +32,7 @@ Discord鯖は[こちら](https://discord.gg/zCWzA8kbgp)<br>
 
 
 <details>
-<summary>2023/11</summary><div>
+<summary>2023/12</summary><div>
 
 ```
 12/30 16:29
