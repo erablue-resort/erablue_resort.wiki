@@ -30,6 +30,10 @@ Discord鯖は[こちら](https://discord.gg/zCWzA8kbgp)<br>
 <details>
 <summary>過去投稿メッセージ</summary><div>
 
+
+<details>
+<summary>2023/11</summary><div>
+
 ```
 12/30 16:29
 ・食事メニュー設定が12時・19時の体力回復タイミングに影響するように
@@ -369,6 +373,8 @@ CSVの記述で搾乳器が搾乳機になっていたのを修正しました�
 スイートルーム処理作成中です。
 ```
 
+
+</div></details>
 <details>
 <summary>2023/11</summary><div>
 
