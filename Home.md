@@ -13,6 +13,17 @@ Discord鯖は[こちら](https://discord.gg/zCWzA8kbgp)<br>
 <br><br>
 
 ```
+1/5 19:00
+古戦場の……開幕だああああああ！！
+
+しばらく更新止まります。
+```
+
+<br><br>
+<details>
+<summary>過去投稿メッセージ</summary><div>
+
+```
 1/4 23:57
 ・写真一覧機能を追加
 	所持数は無制限、写真を選択すると詳細情報を表示
@@ -22,11 +33,6 @@ Discord鯖は[こちら](https://discord.gg/zCWzA8kbgp)<br>
 明日からは古戦場なのでまた更新がしばし止まります。
 火古戦場、楽なボスだといいなぁ……！
 ```
-
-<br><br>
-<details>
-<summary>過去投稿メッセージ</summary><div>
-
 ```
 1/3 21:00
 ・コマンド「写真を撮る」を追加
