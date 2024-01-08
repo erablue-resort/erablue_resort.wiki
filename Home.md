@@ -13,6 +13,19 @@ Discord鯖は[こちら](https://discord.gg/zCWzA8kbgp)<br>
 <br><br>
 
 ```
+1/8 18:48
+・Dropboxの画像まとめにガレヲンを追加しました
+	「alno30」さんより頂きました。ありがとうございます！
+
+画像を頂いたのでまとめだけ更新しました！
+極星器は今３本です！　つらい！
+```
+
+<br><br>
+<details>
+<summary>過去投稿メッセージ</summary><div>
+
+```
 1/5 19:00
 古戦場の……開幕だああああああ！！
 
@@ -21,11 +34,6 @@ Discord鯖は[こちら](https://discord.gg/zCWzA8kbgp)<br>
 1/7追記
 極星器落ちねぇ……
 ```
-
-<br><br>
-<details>
-<summary>過去投稿メッセージ</summary><div>
-
 ```
 1/4 23:57
 ・写真一覧機能を追加
