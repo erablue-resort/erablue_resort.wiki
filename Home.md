@@ -37,6 +37,10 @@ Discord鯖は[こちら](https://discord.gg/zCWzA8kbgp)<br>
 本体更新してみてください。
 ```
 
+<br><br>
+<details>
+<summary>過去投稿メッセージ</summary><div>
+
 ```
 1/30 18:53
 ・弱点コマンド設定をロード時にも変更が反映されるよう変更
@@ -56,10 +60,6 @@ Discord鯖は[こちら](https://discord.gg/zCWzA8kbgp)<br>
 割りと簡単に設定出来るので、好き放題に設定してみてください。
 それをパッチとして提出しても……ええんやで！
 ```
-<br><br>
-<details>
-<summary>過去投稿メッセージ</summary><div>
-
 ```
 本スレ>>634
 ＊おおっと＊
