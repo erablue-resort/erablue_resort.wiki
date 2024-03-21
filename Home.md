@@ -8,7 +8,7 @@ Discord鯖は[こちら](https://discord.gg/zCWzA8kbgp)<br>
 <br><br>
 ※※※※※emuera本体更新の影響で.NET 7が必要になっています！※※※※※<br>
 ※※※※※各自導入をお願いします！※※※※※<br>
-導入URL：https://dotnet.microsoft.com/ja-jp/download<br>
+導入URL：https://dotnet.microsoft.com/ja-jp/download/dotnet/7.0<br>
 マイクロソフト公式ページからDL出来ます。URL踏みたくない人は検索からどうぞ
 <br><br>
 
