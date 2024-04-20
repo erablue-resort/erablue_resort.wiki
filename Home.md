@@ -11,6 +11,10 @@ Discord鯖は[こちら](https://discord.gg/zCWzA8kbgp)<br>
 導入URL：https://dotnet.microsoft.com/ja-jp/download/dotnet/7.0<br>
 マイクロソフト公式ページからDL出来ます。URL踏みたくない人は検索からどうぞ
 <br><br>
+開発中の要望・提案タスク：コマンド「ローション」<br>
+賭け事での罰ゲーム増加<br>
+カード一式を買うことで自宅でポーカーが出来るように（自宅実装後予定）<br>
+<br><br>
 ```
 本スレ>>767
 報告ありがとうございます！
