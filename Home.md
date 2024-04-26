@@ -8,7 +8,8 @@ Discord鯖は[こちら](https://discord.gg/zCWzA8kbgp)<br>
 | --- | --- |
 |本体DL|https://github.com/erablue-resort/erablue_resort/archive/refs/heads/main.zip| 
 |Discord鯖|https://discord.gg/zCWzA8kbgp| 
-|顔グラ画像まとめリンク|https://www.dropbox.com/scl/fo/v1td0v9ud4eucalnnnkal/h?rlkey=9fph7swess03tl9qjf6gfpiic&dl=| 
+|顔グラ画像まとめリンク|https://www.dropbox.com/scl/fo/v1td0v9ud4eucalnnnkal/h?rlkey=9fph7swess03tl9qjf6gfpiic&dl=|
+
 <br><br>
 ■このバリアントは文字サイズ16、行の高さ18を前提に設計しています。<br>
 文字サイズを変える場合は、行の高さを文字サイズの+2か+3程度に設定してください。
