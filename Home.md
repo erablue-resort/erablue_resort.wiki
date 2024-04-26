@@ -4,6 +4,8 @@ erablue_resort本体のダウンロードは、[こちら](https://github.com/er
 Discord鯖は[こちら](https://discord.gg/zCWzA8kbgp)<br>
 有志に生成していただいた顔グラ画像まとめリンクを作りました。[こちら](https://www.dropbox.com/scl/fo/v1td0v9ud4eucalnnnkal/h?rlkey=9fph7swess03tl9qjf6gfpiic&dl=0)よりDL出来ます。<br>
 ※翻訳するとリンクが見えなくなるらしいので、下にURLを直置きします<br>
+|タイトル|URL| 
+| --- | --- |
 |本体DL|https://github.com/erablue-resort/erablue_resort/archive/refs/heads/main.zip| 
 |Discord鯖|https://discord.gg/zCWzA8kbgp| 
 |顔グラ画像まとめリンク|https://www.dropbox.com/scl/fo/v1td0v9ud4eucalnnnkal/h?rlkey=9fph7swess03tl9qjf6gfpiic&dl=| 
