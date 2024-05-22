@@ -1,14 +1,11 @@
 アップロード時のコメントを追加していきます。<br>
-erablue_resort本体のダウンロードは、[こちら](https://github.com/erablue-resort/erablue_resort/archive/refs/heads/main.zip)より入手してください。<br>
 したらばに正引き逆引き制限で書き込めないため、基本的にDiscordで作業中です。
-Discord鯖は[こちら](https://discord.gg/zCWzA8kbgp)<br>
-有志に生成していただいた顔グラ画像まとめリンクを作りました。[こちら](https://www.dropbox.com/scl/fo/v1td0v9ud4eucalnnnkal/h?rlkey=9fph7swess03tl9qjf6gfpiic&dl=0)よりDL出来ます。<br><br>
-※翻訳するとリンクが見えなくなるらしいので、下にURLを直置きします<br>
 |タイトル|URL| 
 | --- | --- |
 |本体DL|https://github.com/erablue-resort/erablue_resort/archive/refs/heads/main.zip| 
 |Discord鯖|https://discord.gg/zCWzA8kbgp| 
-|顔グラ画像まとめリンク|https://www.dropbox.com/scl/fo/v1td0v9ud4eucalnnnkal/h?rlkey=9fph7swess03tl9qjf6gfpiic&dl=|
+|顔グラ画像まとめリンク（5月20日まで全ファイル）|https://78.gigafile.nu/0830-hfae66b2aa3c065a4f4899c43f18744d8|
+|旧顔グラ画像まとめリンク（現在トラフィック制限に引っかかったため停止中）|https://www.dropbox.com/scl/fo/v1td0v9ud4eucalnnnkal/h?rlkey=9fph7swess03tl9qjf6gfpiic&dl=|
 
 <br><br>
 ■このバリアントは文字サイズ16、行の高さ18を前提に設計しています。<br>
