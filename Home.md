@@ -1,5 +1,6 @@
 アップロード時のコメントを追加していきます。<br>
-したらばに正引き逆引き制限で書き込めないため、基本的にDiscordで作業中です。
+したらばに正引き逆引き制限で書き込めないため、基本的にDiscordで作業中です。<br>
+顔グラ画像まとめのDLパスは[era]を設定しています。<br>
 |タイトル|URL| 
 | --- | --- |
 |本体DL|https://github.com/erablue-resort/erablue_resort/archive/refs/heads/main.zip| 
