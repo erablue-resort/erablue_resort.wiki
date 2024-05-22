@@ -4,8 +4,8 @@
 | --- | --- |
 |本体DL|https://github.com/erablue-resort/erablue_resort/archive/refs/heads/main.zip| 
 |Discord鯖|https://discord.gg/zCWzA8kbgp| 
-|顔グラ画像まとめリンク<br>（5月20日まで全ファイル）|https://78.gigafile.nu/0830-hfae66b2aa3c065a4f4899c43f18744d8|
-|旧顔グラ画像まとめリンク<br>（現在トラフィック制限で停止中）|https://www.dropbox.com/scl/fo/v1td0v9ud4eucalnnnkal/h?rlkey=9fph7swess03tl9qjf6gfpiic&dl=|
+|顔グラ画像まとめ<br>（5月20日まで全ファイル）|https://78.gigafile.nu/0830-hfae66b2aa3c065a4f4899c43f18744d8|
+|旧顔グラ画像まとめ<br>（現在トラフィック制限で停止中）|https://www.dropbox.com/scl/fo/v1td0v9ud4eucalnnnkal/h?rlkey=9fph7swess03tl9qjf6gfpiic&dl=|
 
 <br><br>
 ■このバリアントは文字サイズ16、行の高さ18を前提に設計しています。<br>
