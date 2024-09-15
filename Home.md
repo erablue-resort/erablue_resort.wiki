@@ -9,7 +9,7 @@
 | --- | --- |
 |本体DL|https://github.com/erablue-resort/erablue_resort/archive/refs/heads/main.zip| 
 |Discord鯖|https://discord.gg/zCWzA8kbgp| 
-|顔グラ画像まとめ<br>（8月19日まで全ファイル）|https://36.gigafile.nu/0927-kc0ac6677669a8264c3d21c7035872c95|
+|顔グラ画像まとめ<br>（8月19日まで全ファイル）|https://9.gigafile.nu/0922-e24e91f8cc0a0560387e0ee72e2ab4ea0|
 |20日移行更新分|https://www.dropbox.com/scl/fo/v1td0v9ud4eucalnnnkal/h?rlkey=9fph7swess03tl9qjf6gfpiic&dl=|
 
 <br><br>
