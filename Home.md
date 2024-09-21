@@ -10,7 +10,7 @@
 |本体DL|https://github.com/erablue-resort/erablue_resort/archive/refs/heads/main.zip| 
 |Discord鯖|https://discord.gg/zCWzA8kbgp| 
 |顔グラ画像まとめ<br>（9月19日まで全ファイル）|https://89.gigafile.nu/1118-i876b1ed03cd016e0a376db179ab36f61|
-|20日移行更新分|https://www.dropbox.com/scl/fo/v1td0v9ud4eucalnnnkal/h?rlkey=9fph7swess03tl9qjf6gfpiic&dl=|
+|20日以降更新分|https://www.dropbox.com/scl/fo/v1td0v9ud4eucalnnnkal/h?rlkey=9fph7swess03tl9qjf6gfpiic&dl=|
 
 <br><br>
 ■このバリアントは文字サイズ16、行の高さ18を前提に設計しています。<br>
