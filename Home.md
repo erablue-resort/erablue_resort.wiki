@@ -9,7 +9,7 @@
 | --- | --- |
 |本体DL|https://github.com/erablue-resort/erablue_resort/archive/refs/heads/main.zip| 
 |Discord鯖|https://discord.gg/zCWzA8kbgp| 
-|顔グラ画像まとめ<br>（9月19日まで全ファイル）|https://9.gigafile.nu/1026-t33cd67aae31bb29c2ddcb3e2283377e3|
+|顔グラ画像まとめ<br>（9月19日まで全ファイル）|https://46.gigafile.nu/1026-mc03f8fd87b1fdfcd82457b8e363e06bb|
 |20日以降更新分|https://www.dropbox.com/scl/fo/v1td0v9ud4eucalnnnkal/h?rlkey=9fph7swess03tl9qjf6gfpiic&dl=|
 
 <br><br>
@@ -65,6 +65,7 @@
 本スレ>>303
 マジだ、なんかデカい。
 報告ありがとうございます！　ついでに他の画像もチェックして上げ直しますので少々お待ちを。
+	追記：対応完了しました。URLも更新済みです。
 
 本スレ>>306
 ほんとだ！　報告ありがとうございます！
