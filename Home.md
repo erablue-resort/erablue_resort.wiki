@@ -9,8 +9,8 @@
 | --- | --- |
 |本体DL|https://github.com/erablue-resort/erablue_resort/archive/refs/heads/main.zip| 
 |Discord鯖|https://discord.gg/zCWzA8kbgp| 
-|顔グラ画像まとめ<br>（11月16日まで全ファイル）|https://99.gigafile.nu/1216-qe0f85ae17e7fa217ade0b67d66c5c883|
-|11/17日以降更新分|https://www.dropbox.com/scl/fo/v1td0v9ud4eucalnnnkal/h?rlkey=9fph7swess03tl9qjf6gfpiic&dl=|
+|顔グラ画像まとめ<br>（11月24日まで全ファイル）|https://99.gigafile.nu/1224-p528c426de94d42e7583447cd63280d42|
+|11/25日以降更新分|https://www.dropbox.com/scl/fo/v1td0v9ud4eucalnnnkal/h?rlkey=9fph7swess03tl9qjf6gfpiic&dl=|
 
 <br>
 ※DL制限の対策のため、ギガファイルへのまとめは簡易まとめが50MBに達したタイミングで行うものとします。
