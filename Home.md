@@ -7,7 +7,7 @@
 古いファイルに上書きする方法だと、削除したファイルが残って思わぬバグの原因となりますのでよろしくお願いします。<br>
 |タイトル|URL| 
 | --- | --- |
-|インストーラー・更新ツール|https://www.dropbox.com/home/erablue_resort%E6%9B%B4%E6%96%B0%E3%82%A2%E3%83%97%E3%83%AA|
+|インストーラー・更新ツール|https://www.dropbox.com/scl/fo/57iqminmib8um2aqhysvs/ANUIGV3WaubRrCrCRW7TSuE?rlkey=ko8ix18dpv32jqr7plebnamz2&st=4qurd16m&dl=0|
 ||「erablue_resort更新アプリ」はインストールと更新を同じツールで実行出来ます。<br>作成したばかりのため、不具合が出る可能性があります。<br>更新前にはセーブデータをバックアップしてください。<br>問題があった場合は、下にある「本体DL」からデータを直接DLしてください。|
 |Discord鯖|https://discord.gg/zCWzA8kbgp| 
 |顔グラ画像まとめ<br>（2月19日まで全ファイル）|https://3.gigafile.nu/0322-ie34bc247c2a117a1dff052d43bd12a2d|
