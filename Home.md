@@ -13,6 +13,7 @@
 |顔グラ画像まとめ<br>（4月19日まで全ファイル）|https://1.gigafile.nu/0520-n335c9ea5883c7be374ba42ab4ca20d8a|
 |4/20日以降更新分|https://www.dropbox.com/scl/fo/v1td0v9ud4eucalnnnkal/h?rlkey=9fph7swess03tl9qjf6gfpiic&dl=|
 |本体DL|https://github.com/erablue-resort/erablue_resort/archive/refs/heads/main.zip| 
+|過去Verまとめ|https://github.com/daughter-patch/erablue_resort/releases| 
 
 <br>
 ※DL制限の対策のため、ギガファイルへのまとめは簡易まとめが50MBに達したタイミングで行うものとします。
@@ -42,6 +43,15 @@
 
 本スレ>>344
 おっけー、秒で終わるので今日の分で付け足しておきます。
+
+本スレ>>345
+うーむ？　道具装着、コマンド自体出てませんか？　それともコマンドクリック後に失敗しますか？
+失敗の場合は加算要素が羅列してあるはずなので、それをコピペしてもらうと原因がわかりやすいかも。
+バイブについてはその通りなので修正しておきました、報告ありがとうございます！
+
+本スレ>>346,347
+347のやり方で多分大丈夫だと思います。
+過去Verまとめについて、上のリンク集に付け足しときました。
 ```
 
 
