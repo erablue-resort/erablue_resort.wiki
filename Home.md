@@ -10,8 +10,8 @@
 |インストーラー・更新ツール|https://www.dropbox.com/scl/fo/57iqminmib8um2aqhysvs/ANUIGV3WaubRrCrCRW7TSuE?rlkey=ko8ix18dpv32jqr7plebnamz2&st=4qurd16m&dl=0|
 ||「erablue_resort更新アプリ」はインストールと更新を同じツールで実行出来ます。（最終更新25/3/26）<br>作成したばかりのため、不具合が出る可能性があります。<br>更新前にはセーブデータをバックアップしてください。<br>問題があった場合は、下にある「本体DL」からデータを直接DLしてください。|
 |Discord鯖|https://discord.gg/zCWzA8kbgp| 
-|顔グラ画像まとめ<br>（6月19日まで全ファイル）|https://30.gigafile.nu/0719-k375cf666bb88ec511fb0ebd1512fefa7|
-|6/20日以降更新分|https://www.dropbox.com/scl/fo/v1td0v9ud4eucalnnnkal/h?rlkey=9fph7swess03tl9qjf6gfpiic&dl=|
+|顔グラ画像まとめ<br>（7月7日まで全ファイル）|https://13.gigafile.nu/0807-p86a5ee7113e5247cdccb3009ea1ee1e1|
+|7/8日以降更新分|https://www.dropbox.com/scl/fo/v1td0v9ud4eucalnnnkal/h?rlkey=9fph7swess03tl9qjf6gfpiic&dl=|
 |本体DL|https://github.com/erablue-resort/erablue_resort/archive/refs/heads/main.zip| 
 |過去Verまとめ|https://github.com/daughter-patch/erablue_resort/releases| 
 
@@ -31,7 +31,6 @@
 ・アビ奥義の効果説明文統一<br>
 ・アビ奥義の汎用取得条件の設定<br>
 ・ABL成長システムの改修<br>
-・性処理業務の拡充<br>
 ・非エロ陥落の追加、同性非エロ陥落を含む3P機能<br>
 ・チュートリアル関連の整備<br>
 ・多重恋慕縁結びによるキャラハーレム、逆ハー<br>
@@ -60,21 +59,19 @@
 ■最新更新履歴<br>
 
 ```
-7/7 23:23
+7/8 23:05
 ・味見系コマンドの追加
 ・Dropboxの画像まとめのプロメティアを一部追加しました
 	「alno30」さんより頂きました。ありがとうございます！
 ・Dropboxの画像まとめのパチュリーを一部追加しました
 	「ななしの」さんより頂きました。ありがとうございます！
-・Dropboxの画像まとめの巴マミを一部追加、浴衣衣装画像を７０名分追加しました
+・Dropboxの画像まとめの龍崎薫を追加しました
 	「shinn346」さんより頂きました。ありがとうございます！
-・EXキャラ「穂月かえで」「緒山まひろ」「緒山みはり」「室崎みよ」（お兄ちゃんはおしまい！）の追加（取り込み済みパッチ）
-・EXキャラ「ラムザ・ベオルブ」「アルマ・ベオルブ」「アグリアス・オークス」「アルテマ」（ファイナルファンタジーTACTICS）の追加（取り込み済みパッチ）
-・EXキャラ「サイトウ」のアビリティ修正（取り込み済みパッチ）
-・ジャスティス学園関連CSV修正、その他バグ修正（取り込み済みパッチ）
+・EXキャラ「雷神シド」（ファイナルファンタジーTACTICS）の追加（取り込み済みパッチ）
+・EXキャラ「雨宮蓮」（ペルソナ5）の追加（取り込み済みパッチ）
 
-明日はパイズリとフェラチオの味見も追加しつつ。
-もうちょい作業時間取りたいな～～～、頑張ります。
+パイズリとフェラチオについて味見を追加しつつ、これで性処理業務の拡充はOK！
+
 
 パッチ！
 今日のぱっちぇさんは妊娠時頭を撫でる画像！
