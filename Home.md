@@ -21,9 +21,9 @@
 ■このバリアントは文字サイズ16、行の高さ18を前提に設計しています。<br>
 文字サイズを変える場合は、行の高さを文字サイズの+2か+3程度に設定してください。
 <br><br>
-※※※※※emuera本体更新の影響で.NET 8が必要になっています！※※※※※<br>
+※※※※※emuera本体更新の影響で.NET 10が必要になっています！※※※※※<br>
 ※※※※※各自導入をお願いします！※※※※※<br>
-導入URL：https://dotnet.microsoft.com/ja-jp/download/dotnet/8.0<br>
+導入URL：https://dotnet.microsoft.com/ja-jp/download/dotnet/10.0<br>
 マイクロソフト公式ページからDL出来ます。URL踏みたくない人は検索からどうぞ
 <br><br>
 開発中の要望・提案タスク：<br>
