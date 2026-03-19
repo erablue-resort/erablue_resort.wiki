@@ -11,7 +11,7 @@
 ||「erablue_resort更新アプリ」はインストールと更新を同じツールで実行出来ます。（最終更新25/3/26）<br>作成したばかりのため、不具合が出る可能性があります。<br>更新前にはセーブデータをバックアップしてください。<br>問題があった場合は、下にある「本体DL」からデータを直接DLしてください。|
 |Discord鯖|https://discord.gg/zCWzA8kbgp| 
 |顔グラ画像まとめ<br>（3月18日まで全ファイル）|https://122.gigafile.nu/0417-jed5e6fba105a242e741cc9ec2155ffd6|
-|2/19日以降更新分|https://www.dropbox.com/scl/fo/v1td0v9ud4eucalnnnkal/h?rlkey=9fph7swess03tl9qjf6gfpiic&dl=|
+|3/19日以降更新分|https://www.dropbox.com/scl/fo/v1td0v9ud4eucalnnnkal/h?rlkey=9fph7swess03tl9qjf6gfpiic&dl=|
 |本体DL|https://github.com/erablue-resort/erablue_resort/archive/refs/heads/main.zip| 
 |過去Verまとめ|https://github.com/daughter-patch/erablue_resort/releases| 
 
