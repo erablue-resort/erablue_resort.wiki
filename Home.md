@@ -10,8 +10,8 @@
 |インストーラー・更新ツール|https://www.dropbox.com/scl/fo/57iqminmib8um2aqhysvs/ANUIGV3WaubRrCrCRW7TSuE?rlkey=ko8ix18dpv32jqr7plebnamz2&st=4qurd16m&dl=0|
 ||「erablue_resort更新アプリ」はインストールと更新を同じツールで実行出来ます。（最終更新25/3/26）<br>作成したばかりのため、不具合が出る可能性があります。<br>更新前にはセーブデータをバックアップしてください。<br>問題があった場合は、下にある「本体DL」からデータを直接DLしてください。|
 |Discord鯖|https://discord.gg/zCWzA8kbgp| 
-|顔グラ画像まとめ<br>（10月1日まで全ファイル）|https://81.gigafile.nu/1102-k87e157b5090c5582525039c8e2f3ae7a|
-|10/2日以降更新分|https://www.dropbox.com/scl/fo/v1td0v9ud4eucalnnnkal/h?rlkey=9fph7swess03tl9qjf6gfpiic&dl=|
+|顔グラ画像まとめ<br>（10月12日まで全ファイル）|https://115.gigafile.nu/1112-mff3e3a93d8c4cb90b34b61dedaa94778|
+|10/13日以降更新分|https://www.dropbox.com/scl/fo/v1td0v9ud4eucalnnnkal/h?rlkey=9fph7swess03tl9qjf6gfpiic&dl=|
 |本体DL|https://github.com/erablue-resort/erablue_resort/archive/refs/heads/main.zip| 
 |過去Verまとめ|https://github.com/daughter-patch/erablue_resort/releases| 
 |追加MOD|https://www.dropbox.com/scl/fo/csliu75rthxd2ukt08y2a/AO1thaObPYoUX2UbvrWGVUc?rlkey=mkydl2o7udnaq74enam71bx6n&st=epqib34d&dl=0|
