@@ -7,7 +7,7 @@
 古いファイルに上書きする方法だと、削除したファイルが残って思わぬバグの原因となりますのでよろしくお願いします。<br>
 |タイトル|URL| 
 | --- | --- |
-|インストーラー・更新ツール|https://github.com/BluishCat/erablue-resort-sync/releases/tag/v1.0.1|
+|インストーラー・更新ツール|https://github.com/BluishCat/erablue-resort-sync/releases|
 ||有志作成によるerablue_resort 同期アプリです。本体データだけでなく、画像の取得も行います。<br>念のため定期的にセーブデータをバックアップしてください。<br>問題があった場合は、下にある「本体DL」からデータを直接DLしてください。|
 |Discord鯖|https://discord.gg/zCWzA8kbgp| 
 |顔グラ画像まとめ<br>（11月12日まで全ファイル）|https://120.gigafile.nu/0113-l867e38a5e1ed4ce40d30a62639363be6|
