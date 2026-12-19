@@ -10,8 +10,8 @@
 |インストーラー・更新ツール|https://github.com/BluishCat/erablue-resort-sync/releases|
 ||有志作成によるerablue_resort 同期アプリです。本体データだけでなく、画像の取得も行います。<br>念のため定期的にセーブデータをバックアップしてください。<br>問題があった場合は、下にある「本体DL」からデータを直接DLしてください。|
 |Discord鯖|https://discord.gg/zCWzA8kbgp| 
-|顔グラ画像まとめ<br>（11月18日まで全ファイル）|https://70.gigafile.nu/0118-i21bc715c4b1ed5254d6b7a30604ff357|
-|11/19日以降更新分|https://www.dropbox.com/scl/fo/v1td0v9ud4eucalnnnkal/h?rlkey=9fph7swess03tl9qjf6gfpiic&dl=|
+|顔グラ画像まとめ<br>（12月18日まで全ファイル）|https://10.gigafile.nu/0217-m0805da872d9f70443ea9615c12f747f5|
+|12/19日以降更新分|https://www.dropbox.com/scl/fo/v1td0v9ud4eucalnnnkal/h?rlkey=9fph7swess03tl9qjf6gfpiic&dl=|
 |本体DL|https://github.com/erablue-resort/erablue_resort/archive/refs/heads/main.zip| 
 |過去Verまとめ|https://github.com/daughter-patch/erablue_resort/releases| 
 |追加MOD|https://www.dropbox.com/scl/fo/csliu75rthxd2ukt08y2a/AO1thaObPYoUX2UbvrWGVUc?rlkey=mkydl2o7udnaq74enam71bx6n&st=epqib34d&dl=0|
